@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/bhumi12659/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/bhumi12659/LeetCode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/bhumi12659/LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/bhumi12659/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhumi12659/LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhumi12659/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/bhumi12659/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/bhumi12659/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/bhumi12659/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
