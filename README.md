@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhumi12659/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/bhumi12659/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/bhumi12659/LeetCode/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3794-reverse-string-prefix](https://github.com/bhumi12659/LeetCode/tree/master/3794-reverse-string-prefix) |
 ## String
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2278-percentage-of-letter-in-string](https://github.com/bhumi12659/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/bhumi12659/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/bhumi12659/LeetCode/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3794-reverse-string-prefix](https://github.com/bhumi12659/LeetCode/tree/master/3794-reverse-string-prefix) |
 | [4102-count-valid-substrings-i](https://github.com/bhumi12659/LeetCode/tree/master/4102-count-valid-substrings-i) |
 ## Sliding Window
 |  |
